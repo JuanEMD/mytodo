@@ -1,0 +1,20 @@
+{
+  "name": "mytodo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:api": "pnpm --filter @mytodo/api dev",
+    "dev:web": "pnpm --filter @mytodo/web dev",
+    "build:api": "pnpm --filter @mytodo/api build",
+    "build:web": "pnpm --filter @mytodo/web build",
+    "test:api": "pnpm --filter @mytodo/api test",
+    "test:web": "pnpm --filter @mytodo/web test",
+    "lint:api": "pnpm --filter @mytodo/api lint",
+    "lint:web": "pnpm --filter @mytodo/web lint"
+  },
+  "engines": {
+    "node": ">=22.17.0",
+    "pnpm": ">=9.0.0"
+  }
+}
